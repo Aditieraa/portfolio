@@ -1,0 +1,5 @@
+# local server logs
+.logs/
+
+# browser screenshots used while building
+shots/

@@ -10,7 +10,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@300;400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="assets/portrait-cutout.webp">
 <link rel="preload" as="image" href="assets/smile.webp">
-<link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=46">
 </head>
 <body>
 <div class="grain" aria-hidden="true"></div>
@@ -47,7 +47,7 @@
 
     <div class="stage">
       <div class="figure">
-        <img class="portrait" src="assets/portrait-cutout.webp" alt="Faceted low-poly portrait of Aditi Talekar against a cobalt blue background, framed by deep green leaves" width="1672" height="941" fetchpriority="high" decoding="async">
+        <img class="portrait" src="assets/portrait-cutout-v2.webp" alt="Faceted low-poly portrait of Aditi Talekar against a cobalt blue background, framed by deep green leaves" width="1672" height="941" fetchpriority="high" decoding="async">
         <img class="smile" src="assets/smile.webp" alt="" aria-hidden="true" width="340" height="260" decoding="async">
         <img class="hair hair-left" src="assets/hair-left.webp" alt="" aria-hidden="true" decoding="async">
         <img class="hair hair-right" src="assets/hair-right.webp" alt="" aria-hidden="true" decoding="async">
@@ -70,7 +70,7 @@
         Full-stack &amp; AI
       </p>
       <p class="copy copy--rb">
-        Open to SDE and AI/ML roles. Most recently at Capgemini.
+        Open to Software Development Engineer (SDE) and AI/ML roles. Most recently at Capgemini.
       </p>
     </div>
 
@@ -86,27 +86,29 @@
     <div class="wrap">
       <div class="paper-head">
         <p class="eyebrow">01 — About</p>
-        <p class="paper-meta">Navi Mumbai, IN · open to SDE &amp; AI/ML</p>
+        <p class="paper-meta">Navi Mumbai, IN · open to Software Development Engineer &amp; AI/ML</p>
       </div>
 
-      <h2 class="statement statement--about">Software that thinks,<br>and interfaces that make<br>thinking <em>feel effortless</em>.</h2>
-
       <div class="about-grid">
-        <div class="about-text">
-          <p class="lead">I build AI products end to end — the model, the API, the interface, and the last ten percent of detail that makes software feel considered.</p>
-          <p>My newest build is <strong>GROZI</strong>, an AI inventory and hyperlocal promo assistant that reads stock, predicts what will move and writes the local offer that sells it. Before that: AI recruitment tooling at Ross Warner, a six-agent analytics tower, a last-mile navigation engine and a real-time fitness coach.</p>
-          <p>Mostly Python, TypeScript and React, with LLM APIs doing the heavy lifting where they genuinely help. I’m finishing my B.E. in Information Technology at Datta Meghe College of Engineering, Navi Mumbai.</p>
+        <div class="about-copy">
+          <h2 class="statement statement--about">Software that thinks,<br>and interfaces that make<br>thinking <em>feel effortless</em>.</h2>
 
-          <div class="about-links">
-            <a href="https://www.linkedin.com/in/aditi-talekar-27a142262/" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a>
-            <a href="https://github.com/Aditieraa" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
-            <a href="mailto:adititalekar2005@gmail.com">Email <span>↗</span></a>
+          <div class="about-text">
+            <p class="lead">I build AI products end to end — the model, the API, the interface, and the last ten percent of detail that makes software feel considered.</p>
+            <p>My newest build is <strong>GROZI</strong>, an AI inventory and hyperlocal promo assistant that reads stock, predicts what will move and writes the local offer that sells it. Before that: AI recruitment tooling at Ross Warner, a six-agent analytics tower, a last-mile navigation engine and a real-time fitness coach.</p>
+            <p>Mostly Python, TypeScript and React, with LLM APIs doing the heavy lifting where they genuinely help. I’m finishing my B.E. in Information Technology at Datta Meghe College of Engineering, Navi Mumbai.</p>
+
+            <div class="about-links">
+              <a href="https://www.linkedin.com/in/aditi-talekar-27a142262/" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a>
+              <a href="https://github.com/Aditieraa" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+              <a href="mailto:adititalekar2005@gmail.com">Email <span>↗</span></a>
+            </div>
           </div>
         </div>
 
         <aside class="profile">
           <div class="profile-media">
-            <img src="assets/portrait-photo.webp" alt="Aditi Talekar holding her first-prize trophy and certificate at DMCE Milestone 2026" width="960" height="1200" loading="lazy" decoding="async">
+            <img src="assets/portrait-photo.webp" alt="Aditi Talekar holding her first-prize trophy and certificate at DMCE Milestone 2026" width="960" height="1200" decoding="async">
             <span class="profile-tag">Milestone 2026 · 1st prize</span>
           </div>
           <div class="profile-body">
@@ -122,6 +124,25 @@
         </aside>
       </div>
 
+      <div class="stats">
+        <div class="stat">
+          <span class="stat-value">04</span>
+          <span class="stat-label">Internships</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">06</span>
+          <span class="stat-label">Hackathon awards</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">05</span>
+          <span class="stat-label">Shipped builds</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">8.79</span>
+          <span class="stat-label">CGPA / 10</span>
+        </div>
+      </div>
+
       <div class="skills">
         <div class="skills-head">
           <p class="eyebrow">Toolkit</p>
@@ -133,25 +154,41 @@
             <p>JavaScript (ES6+), TypeScript, Python, Java</p>
           </div>
           <div class="skill-group">
+            <h3><span>02</span>Frameworks</h3>
+            <p>React, Next.js (SSR/SSG), Node.js, Express, Flask, FastAPI, Flutter, Three.js, D3.js, HTML5</p>
+          </div>
+          <div class="skill-group">
+            <h3><span>03</span>AI / Machine learning</h3>
+            <p>Machine learning, deep learning, NLP, LLM integration, prompt engineering, XGBoost, LSTM, Prophet, OpenCV, MediaPipe, NumPy, NLTK, AI-powered web &amp; mobile apps</p>
+          </div>
+          <div class="skill-group">
             <h3><span>04</span>UI &amp; styling</h3>
             <p>Tailwind CSS, CSS Modules, styled components, Bootstrap, Figma</p>
           </div>
           <div class="skill-group">
-            <h3><span>02</span>Frameworks</h3>
-            <p>React, Next.js (SSR/SSG), Node.js, Express, Flask, FastAPI, Flutter, Three.js, D3.js</p>
-          </div>
-          <div class="skill-group">
             <h3><span>05</span>Tools &amp; platforms</h3>
-            <p>Git, GitHub, Docker, Firebase, Supabase, Postman, Render, Jupyter, Colab, Kaggle, Power BI, Tableau, Arduino (IoT)</p>
-          </div>
-          <div class="skill-group">
-            <h3><span>03</span>AI / Machine learning</h3>
-            <p>Machine learning, deep learning, NLP, LLM integration, prompt engineering, XGBoost, LSTM, Prophet, OpenCV, MediaPipe</p>
+            <p>Git, GitHub, GitLab, Docker, Firebase, Supabase, Postman, Render, Vercel, Jupyter, Colab, Kaggle, Power BI, Tableau, Arduino (IoT), n8n, MS Office / Google Workspace (Docs, Sheets), CRM &amp; lead tracking</p>
           </div>
           <div class="skill-group">
             <h3><span>06</span>Databases</h3>
-            <p>MySQL, Supabase, SQL</p>
+            <p>MySQL, PostgreSQL, Supabase, SQL</p>
           </div>
+          <div class="skill-group">
+            <h3><span>07</span>AI platforms &amp; APIs</h3>
+            <p>Claude API, Claude Code, Model Context Protocol, Amazon Bedrock, Google Vertex AI, Gemini, Groq, Llama 3.3</p>
+          </div>
+          <div class="skill-group">
+            <h3><span>08</span>Interpersonal skills</h3>
+            <p>Persuasive communication, active listening, presentation &amp; pitching, negotiation, public speaking</p>
+          </div>
+        </div>
+
+        <div class="repos reveal">
+          <div class="repos-head">
+            <p class="eyebrow">Open source</p>
+            <p class="paper-meta">33 public repositories since Nov 2023</p>
+          </div>
+          <p class="repos-line">Code and smaller builds live at <a href="https://github.com/Aditieraa" target="_blank" rel="noreferrer">github.com/Aditieraa</a> — including JalVedh AI (side-scan sonar debris detection front end, Smart India Hackathon 2026), ShieldHer SafeHaven, StockPrice, WorkStream Manager and My-Ecommerce-Website.</p>
         </div>
       </div>
     </div>
@@ -174,9 +211,17 @@
             <ul class="stack">
               <li>AI inventory</li><li>Hyperlocal promos</li><li>Solo build</li><li>0 → 1</li>
             </ul>
-            <a class="project-link" href="https://github.com/Aditieraa/GROZI-ShopSense" target="_blank" rel="noreferrer">Repository <span aria-hidden="true">↗</span></a>
+            <div class="project-links">
+              <a class="project-link" href="https://grozi-shopsense.vercel.app/" target="_blank" rel="noreferrer">Live site <span aria-hidden="true">↗</span></a>
+              <a class="project-link" href="https://github.com/Aditieraa/GROZI-ShopSense" target="_blank" rel="noreferrer">Repository <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
-          <span class="meta">AI · Commerce<br>Solo build</span>
+          <div class="project-side">
+            <a class="shot" href="https://grozi-shopsense.vercel.app/" target="_blank" rel="noreferrer" aria-label="Open the GROZI live site">
+              <img src="assets/grozi.webp" alt="GROZI storefront: “Your store. Your stock. Your intelligence.” beside a produce basket and stock-health cards" width="1600" height="912" decoding="async">
+            </a>
+            <span class="meta">AI · Commerce<br>Solo build</span>
+          </div>
         </article>
 
         <article class="project reveal">
@@ -187,9 +232,17 @@
             <ul class="stack">
               <li>React</li><li>TypeScript</li><li>Tailwind</li><li>FastAPI</li><li>Supabase</li><li>Gemini</li><li>Groq</li>
             </ul>
-            <a class="project-link" href="https://github.com/Aditieraa/Rootly" target="_blank" rel="noreferrer">Repository <span aria-hidden="true">↗</span></a>
+            <div class="project-links">
+              <a class="project-link" href="https://rootlyfinal.onrender.com/" target="_blank" rel="noreferrer">Live site <span aria-hidden="true">↗</span></a>
+              <a class="project-link" href="https://github.com/Aditieraa/Rootly" target="_blank" rel="noreferrer">Repository <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
-          <span class="meta">AI · EdTech<br>Hackathon build</span>
+          <div class="project-side">
+            <a class="shot" href="https://rootlyfinal.onrender.com/" target="_blank" rel="noreferrer" aria-label="Open the Rootly live site">
+              <img src="assets/rootly-landing.webp" alt="Rootly landing page: “Find the root of why you struggle”, with a 10K+ students proof strip" width="1600" height="922" decoding="async">
+            </a>
+            <span class="meta">AI · EdTech<br>Hackathon build</span>
+          </div>
         </article>
 
         <article class="project reveal">
@@ -201,7 +254,12 @@
               <li>React</li><li>TypeScript</li><li>Node.js</li><li>Express</li><li>Python</li><li>XGBoost</li><li>LSTM</li><li>Prophet</li>
             </ul>
           </div>
-          <span class="meta">AI · Analytics<br>Multi-agent</span>
+          <div class="project-side">
+            <figure class="shot">
+              <img src="assets/nexa-landing.webp" alt="NEXA landing page: “See the signal. Move with clarity.” with six agent roles orbiting the NEXA core" width="1600" height="894" decoding="async">
+            </figure>
+            <span class="meta">AI · Analytics<br>Multi-agent</span>
+          </div>
         </article>
 
         <article class="project reveal">
@@ -212,9 +270,16 @@
             <ul class="stack">
               <li>React</li><li>Flask</li><li>Llama 3.3</li><li>NLTK</li><li>OpenStreetMap</li>
             </ul>
-            <a class="project-link" href="https://github.com/Aditieraa/RapidReach" target="_blank" rel="noreferrer">Repository <span aria-hidden="true">↗</span></a>
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/Aditieraa/RapidReach" target="_blank" rel="noreferrer">Repository <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
-          <span class="meta">AI · Mapping<br>Hackathon build</span>
+          <div class="project-side">
+            <figure class="shot">
+              <img src="assets/rapidreach.webp" alt="Nine RapidReach screens: the address analyser, dashboard, map preview, how-it-works steps and the AI assistant" width="1600" height="900" decoding="async">
+            </figure>
+            <span class="meta">AI · Mapping<br>Hackathon build</span>
+          </div>
         </article>
 
         <article class="project reveal">
@@ -225,31 +290,111 @@
             <ul class="stack">
               <li>Python</li><li>OpenCV</li><li>MediaPipe</li><li>NumPy</li>
             </ul>
-            <a class="project-link" href="https://github.com/Aditieraa/fit-ai-coach" target="_blank" rel="noreferrer">Repository <span aria-hidden="true">↗</span></a>
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/Aditieraa/fit-ai-coach" target="_blank" rel="noreferrer">Repository <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
-          <span class="meta">Computer vision<br>Desktop app</span>
+          <div class="project-side">
+            <figure class="shot">
+              <img src="assets/fitness-trainer-app.webp" alt="The Real Time AI Fitness Trainer running in VS Code beside its Python source: squat detection with a live pose skeleton, rep count and form cues overlaid on the camera feed" width="1600" height="899" decoding="async">
+            </figure>
+            <span class="meta">Computer vision<br>Desktop app</span>
+          </div>
         </article>
+      </div>
+
+      <div class="more-builds reveal">
+        <p class="eyebrow">Also built</p>
+        <div class="more-grid">
+          <article>
+            <h3>CipherFlow</h3>
+            <p>A cinematic 3D Mastermind-style puzzle game in TypeScript — Vite and Tailwind, deployed on Vercel. Built with team Thunder Tribe.</p>
+            <div class="more-links">
+              <a href="https://cipher-flow-thunder-tribe-horizon-h.vercel.app" target="_blank" rel="noreferrer">Live <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/Aditieraa/CipherFlow-Thunder-Tribe-Horizon-Hackathon" target="_blank" rel="noreferrer">Repository <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article>
+            <h3>Beyond Horizon</h3>
+            <p>An AI/ML observatory in two forms — the IoT-hardware version entered at Electrowiz 2026, and a software-only version for Code-a-thon 2.0.</p>
+            <div class="more-links">
+              <a href="https://beyond-horizon-neural-ninjas.onrender.com" target="_blank" rel="noreferrer">Live <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/Aditieraa/BEYOND-FINAL-ELECTROWIZZ" target="_blank" rel="noreferrer">IoT repo <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/Aditieraa/beyond-horizon-final" target="_blank" rel="noreferrer">Software repo <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article>
+            <h3>Driver Drowsiness Detection</h3>
+            <p>A machine-learning model that detects driver drowsiness. Academic project guided by Mrs. Kirti Pankaj Rane, DMCE.</p>
+          </article>
+        </div>
       </div>
 
       <a class="work-link" href="https://github.com/Aditieraa" target="_blank" rel="noreferrer">
         <span>More builds on GitHub</span><span aria-hidden="true">↗</span>
       </a>
+
+      <div class="process">
+        <div class="process-head">
+          <p class="eyebrow">How I build</p>
+          <p class="eyebrow process-note">Model → API → interface → last ten percent</p>
+        </div>
+        <ol class="process-grid">
+          <li class="process-step">
+            <span class="process-num">01</span>
+            <h3>Understand</h3>
+            <p>Read the workflow and the people in it before choosing a model.</p>
+          </li>
+          <li class="process-step">
+            <span class="process-num">02</span>
+            <h3>Model</h3>
+            <p>Train or wire the smallest model that earns its place in the product.</p>
+          </li>
+          <li class="process-step">
+            <span class="process-num">03</span>
+            <h3>Interface</h3>
+            <p>Design the screen that makes the output obvious at a glance.</p>
+          </li>
+          <li class="process-step">
+            <span class="process-num">04</span>
+            <h3>Last 10%</h3>
+            <p>Sweat the edge cases, copy and motion until it feels considered.</p>
+          </li>
+        </ol>
+      </div>
     </div>
   </section>
 
   <section class="journey" id="journey">
     <div class="wrap">
-      <p class="eyebrow">03 — Journey</p>
-      <h2 class="statement reveal">Internships, classrooms,<br>and a lot of shipped<br><em>side quests</em>.</h2>
+      <div class="journey-head">
+        <p class="eyebrow">03 — Journey</p>
+        <p class="paper-meta">Internships · School · Polytechnic · Degree</p>
+      </div>
+      <h2 class="statement reveal">Internships, education,<br>and a lot of shipped<br><em>side quests</em>.</h2>
 
       <div class="timeline">
+        <p class="tl-group">Experience <span>Four internships</span></p>
         <div class="tl-item reveal">
-          <span class="tl-year">Jul 2026 — Sep 2026</span>
+          <span class="tl-year">06 Jul — 04 Sep 2026</span>
           <div>
             <h3>Associate Software Engineer Intern</h3>
             <span class="tl-place">Capgemini Technology Services India · Navi Mumbai</span>
           </div>
-          <p>Built and optimised AI/ML solutions with software engineering best practice, working across teams on development, troubleshooting and applied debugging.</p>
+          <p>Built and optimised AI/ML solutions with software engineering best practice, working across teams on development, troubleshooting and applied debugging. Interned from 06 July to 04 September 2026 under Debargho Bhattacharyya; completion certified by Capgemini.</p>
+          <figure class="tl-strip">
+            <div class="tl-strip-grid">
+              <img class="fit" src="assets/capgemini-team.webp" alt="Aditi Talekar with the Capgemini team in the Navi Mumbai office" width="1280" height="589" decoding="async">
+              <img src="assets/capgemini-gate.webp" alt="The Capgemini sign at the Navi Mumbai campus gate" width="1280" height="720" decoding="async">
+              <img src="assets/capgemini-building.webp" style="object-position:center 78%" alt="Aditi Talekar outside the Capgemini building in Navi Mumbai" width="800" height="1421" decoding="async">
+              <img src="assets/capgemini-selfie-campus.webp" style="object-position:center 56%" alt="Aditi Talekar in a selfie with the Capgemini office behind her" width="800" height="1422" decoding="async">
+            </div>
+            <figcaption class="tl-caption">Capgemini · Navi Mumbai</figcaption>
+          </figure>
+          <figure class="tl-cert tl-cert--letter">
+            <a href="assets/capgemini-completion-letter.webp" target="_blank" rel="noreferrer"><img src="assets/capgemini-completion-letter.webp" alt="Capgemini internship completion certificate for Aditi Haresh Talekar, 6 July to 4 September 2026, under the guidance of Debargho Bhattacharyya, reference 5855094732" width="1130" height="1600" decoding="async"></a>
+            <figcaption class="tl-caption">Internship completion certificate · Capgemini · 7 Sep 2026</figcaption>
+          </figure>
         </div>
 
         <div class="tl-item reveal">
@@ -259,6 +404,27 @@
             <span class="tl-place">Ross Warner HR Solutions · Mumbai</span>
           </div>
           <p>Built an AI-powered recruitment platform with CV screening, JD generation and AI pre-screening interviews, plus an internal dashboard and a full-stack hiring workflow.</p>
+          <figure class="tl-strip">
+            <div class="tl-strip-grid tl-strip-grid--duo">
+              <img src="assets/ross-warner-office.webp" alt="The Ross Warner HR Solutions office entrance in Mumbai" width="480" height="1066" decoding="async">
+              <img src="assets/ross-warner-interior.webp" alt="Desks inside the Ross Warner HR Solutions office" width="480" height="1066" decoding="async">
+            </div>
+            <figcaption class="tl-caption">Ross Warner HR Solutions · Mumbai</figcaption>
+          </figure>
+          <figure class="tl-strip">
+            <div class="tl-strip-grid tl-strip-grid--wide">
+              <img class="fit" src="assets/ross-warner-summer.webp" alt="Collage of team evenings with the Ross Warner HR Solutions team — dinners, group portraits and the restaurant" width="800" height="1131" decoding="async">
+              <img class="fit" src="assets/ross-warner-christmas.webp" alt="Christmas collage at Ross Warner HR Solutions — team selfies, gifts and the office Christmas tree" width="480" height="853" decoding="async">
+            </div>
+            <figcaption class="tl-caption">Team evenings and Christmas at the office</figcaption>
+          </figure>
+          <figure class="tl-strip">
+            <div class="tl-strip-grid tl-strip-grid--letter">
+              <a href="assets/ross-warner-lor-1.webp" target="_blank" rel="noreferrer"><img src="assets/ross-warner-lor-1.webp" alt="Page one of the Ross Warner HR Solutions letter of recommendation for Aditi Talekar, signed by Divya Hegde and dated 26 June 2026" width="1132" height="1600" decoding="async"></a>
+              <a href="assets/ross-warner-lor-2.webp" target="_blank" rel="noreferrer"><img src="assets/ross-warner-lor-2.webp" alt="Page two of the Ross Warner HR Solutions letter of recommendation for Aditi Talekar, signed by Divya Hegde and dated 26 June 2026" width="1132" height="1600" decoding="async"></a>
+            </div>
+            <figcaption class="tl-caption">Letter of recommendation · Divya Hegde, Business Head-Ops, Ross Warner HR Solutions · 26 Jun 2026</figcaption>
+          </figure>
         </div>
 
         <div class="tl-item reveal">
@@ -268,18 +434,64 @@
             <span class="tl-place">Vision InfoTech · Mumbai</span>
           </div>
           <p>Developed FarmIQ Soil Guardian, an IoT system that monitors and analyses soil health for optimised farming.</p>
+          <figure class="tl-strip">
+            <div class="tl-strip-grid">
+              <img class="doc" src="assets/farmiq-cert.webp" alt="Certificate of industry-guided project completion for FarmIQ Soil Guardian, awarded to Aditi Talekar by Vision InfoTech" width="800" height="1131" decoding="async">
+              <img src="assets/farmiq-build.webp" alt="The FarmIQ Soil Guardian rover: red wheels, a solar-panel roof and a sensor rig on the chassis" width="800" height="1130" decoding="async">
+              <img src="assets/farmiq-electronics.webp" alt="Close-up of the FarmIQ rover’s wiring, motor drivers and sensor board" width="800" height="1130" decoding="async">
+              <img src="assets/farmiq-terminal.webp" alt="Two phone terminals streaming live soil-moisture readings with pump, movement and soil commands" width="800" height="1131" decoding="async">
+            </div>
+            <figcaption class="tl-caption">FarmIQ Soil Guardian · Vision InfoTech</figcaption>
+          </figure>
         </div>
 
         <div class="tl-item reveal">
           <span class="tl-year">Jun 2023 — Jul 2023</span>
           <div>
-            <h3>SDE Intern</h3>
+            <h3>Software Development Engineer (SDE) Intern</h3>
             <span class="tl-place">Vision InfoTech · Mumbai</span>
           </div>
-          <p>Built a Java Swing desktop app for ISP customer registration, billing and service plans, backed by a MySQL database.</p>
+          <p>Completed a six-week Software Development Engineer internship, building a Java Swing desktop app for ISP customer registration, billing and service plans, backed by a MySQL database.</p>
+          <figure class="tl-cert">
+            <a href="assets/vision-infotech-sde-cert.webp" target="_blank" rel="noreferrer"><img src="assets/vision-infotech-sde-cert.webp" alt="Certificate of internship completion awarded to Aditi Talekar for the six-week Software Development Engineer internship at Vision InfoTech, signed by Mrs. Sakshi Parab" width="1080" height="756" decoding="async"></a>
+            <figcaption class="tl-caption">Certificate of internship completion · Vision InfoTech</figcaption>
+          </figure>
         </div>
 
+        <p class="tl-group">Buildathon <span>Jun — Aug 2026</span></p>
         <div class="tl-item reveal">
+          <span class="tl-year">Jun 2026 — Aug 2026</span>
+          <div>
+            <h3>BuildX’26 Participant</h3>
+            <span class="tl-place">Resourcio Community × IIC, IIT Kharagpur</span>
+          </div>
+          <p>Six weeks of building rather than ideating — experimenting, solving problems and turning ideas into real products between 1 June and 22 August 2026.</p>
+          <figure class="tl-cert">
+            <a href="assets/buildx26.webp" target="_blank" rel="noreferrer"><img src="assets/buildx26.webp" alt="BuildX’26 certificate of participation awarded to Aditi Talekar for the six-week buildathon, 1 June to 22 August 2026" width="1198" height="1536" decoding="async"></a>
+            <figcaption class="tl-caption">Certificate of participation · BuildX’26</figcaption>
+          </figure>
+        </div>
+
+        <p class="tl-group">Sessions <span>Jun 2025</span></p>
+        <div class="tl-item reveal">
+          <span class="tl-year">Jun 2025</span>
+          <div>
+            <h3>From Campus to Career: A Googler’s Guide</h3>
+            <span class="tl-place">Google Developer Groups on Campus · BVDU DMS, Navi Mumbai</span>
+          </div>
+          <p>A career guidance session with Rakesh Varade, Cloud Architect at Google Cloud Mumbai — on taking the step from campus into a career in tech.</p>
+          <figure class="tl-strip">
+            <div class="tl-strip-grid tl-strip-grid--three">
+              <img class="fit" src="assets/gdg-session-group.webp" alt="Aditi Talekar with the attendees at the From Campus to Career: A Googler’s Guide session" width="1280" height="909" decoding="async">
+              <img src="assets/gdg-session-talk.webp" style="object-position:center 70%" alt="Rakesh Varade speaking beside a slide reading ‘Trust yourself. You know more than you think you do.’" width="1152" height="1536" decoding="async">
+              <img src="assets/gdg-session-slide.webp" alt="Event slide for From Campus to Career: A Googler’s Guide, featuring Rakesh Varade, 28 June 2025" width="1280" height="960" decoding="async">
+            </div>
+            <figcaption class="tl-caption">GDG on Campus · BVDU DMS, Navi Mumbai · 28 Jun 2025</figcaption>
+          </figure>
+        </div>
+
+        <p class="tl-group tl-group--edu">Education <span>School · Polytechnic · Degree</span></p>
+        <div class="tl-item tl-item--edu reveal">
           <span class="tl-year">Aug 2024 — May 2027</span>
           <div>
             <h3>B.E. Information Technology</h3>
@@ -288,13 +500,26 @@
           <p>CGPA 8.79. Information technology, with AI/ML and full-stack work alongside the coursework.</p>
         </div>
 
-        <div class="tl-item reveal">
+        <div class="tl-item tl-item--edu reveal">
           <span class="tl-year">Jun 2021 — Jun 2024</span>
           <div>
             <h3>Diploma in Information Technology</h3>
             <span class="tl-place">Vidyalankar Polytechnic · Vadala, Mumbai</span>
           </div>
-          <p>89.19%. Information technology, 2021–2024.</p>
+          <p>89.19%. School-leaving diploma in information technology, 2021–2024 — including a Cybersecurity Awareness Poster built for the department’s initiative.</p>
+          <figure class="tl-cert tl-cert--poster">
+            <a href="assets/cybersecurity-poster.webp" target="_blank" rel="noreferrer"><img src="assets/cybersecurity-poster.webp" alt="Cybersecurity Awareness Poster by Aditi Talekar for the Department of Information Technology, Vidyalankar Polytechnic" width="1080" height="1440" decoding="async"></a>
+            <figcaption class="tl-caption">Cybersecurity Awareness Poster · Diploma project</figcaption>
+          </figure>
+        </div>
+
+        <div class="tl-item tl-item--edu reveal">
+          <span class="tl-year">Jun 2020 — May 2021</span>
+          <div>
+            <h3>Secondary School Certificate (SSC)</h3>
+            <span class="tl-place">Sahakar Vidya Prasarak Mandal English Medium School · Kalwa, Thane</span>
+          </div>
+          <p>88.60%. Class 10 schooling, 2020–2021.</p>
         </div>
       </div>
     </div>
@@ -311,25 +536,210 @@
             <li><span class="award-rank">1st</span><div><h3>HackHive 2025</h3><p>Developer pairing platform, built in eight hours at DMCE.</p></div></li>
             <li><span class="award-rank">1st</span><div><h3>Institute-Level Hackathon</h3><p>Dynamic college website, Vidyalankar Polytechnic.</p></div></li>
             <li><span class="award-rank">2nd</span><div><h3>Code Crafters 3.0</h3><p>Rootly, the AI-driven EdTech platform, at a 24-hour SCOE hackathon.</p></div></li>
-            <li><span class="award-rank">2nd</span><div><h3>Electrowiz 2026</h3><p>National-level project competition, DMCE Airoli — IoT observatory.</p></div></li>
+            <li><span class="award-rank">2nd</span><div><h3>Electrowiz 2026</h3><p>National-level project competition, DMCE Airoli — Beyond Horizon, the IoT observatory, with team Deepsky Engineers.</p></div></li>
             <li><span class="award-rank">3rd</span><div><h3>TechVanza Hackathon</h3><p>RapidReach, an AI/ML navigation solution, at SVKM’s Usha Pravin Gandhi College.</p></div></li>
-            <li><span class="award-rank award-rank--word">Runner-up</span><div><h3>PromptWars × TechVanza</h3><p>GROZI — Smart Inventory. Smarter Commerce, my implementation of ShopSense: an AI-powered inventory and hyperlocal promo assistant. Built solo.</p></div></li>
+            <li><span class="award-rank">Runner-up</span><div><h3>PromptWars × TechVanza</h3><p>GROZI — Smart Inventory. Smarter Commerce, my implementation of ShopSense: an AI-powered inventory and hyperlocal promo assistant. Built solo.</p></div></li>
+            <li><span class="award-rank">Finalist</span><div><h3>Code-a-thon 2.0</h3><p>Beyond Horizon, the software-only observatory, at the CSI chapter contest, DMCE Computer Engineering — 6 Feb 2026.</p></div></li>
           </ol>
         </div>
 
-        <div>
+        <div class="cert-feature">
           <h2 class="rec-title">Certifications</h2>
-          <ul class="certs">
-            <li><h3>Learn Generative AI</h3><span>EduBridge, with Capgemini &amp; SAP</span><p>Generative AI concepts, tools and applications.</p></li>
-            <li><h3>AWS Academy Cloud Security Foundations</h3><span>AWS Academy</span><p>IAM, data protection, encryption and cloud monitoring.</p></li>
-            <li><h3>Claude Certified Developer: Foundations</h3><span>Anthropic</span><p>Prompt engineering, Claude API integration, tool use, LLM application architecture.</p></li>
-            <li><h3>Advanced Python Projects: Build AI Applications</h3><span>LinkedIn Learning</span><p>Python programming and AI application development.</p></li>
-          </ul>
+          <p class="cert-intro">22 credentials across AI engineering, cloud security and software development — the flagship one below, the rest just after.</p>
 
-          <div class="langs">
-            <p class="langs-title">Languages</p>
-            <p>English · Marathi · Hindi</p>
-          </div>
+          <a class="cert-feature-card" href="assets/claude-cert.webp" target="_blank" rel="noreferrer">
+            <img src="assets/claude-cert.webp" alt="Claude Certified Developer – Foundations certificate issued to Aditi Talekar by Anthropic on 3 September 2026" width="1080" height="834" decoding="async">
+            <span class="cert-feature-body">
+              <span class="cert-title-row">
+                <img src="assets/claude-badge.webp" alt="Claude Certified Developer – Foundations badge" width="42" height="42" decoding="async">
+                <span class="cert-title-text">Claude Certified Developer — Foundations</span>
+              </span>
+              <span class="cert-meta">Anthropic · Issued Sep 2026 · Expires Sep 2027</span>
+              <span class="cert-link">Open certificate ↗</span>
+            </span>
+          </a>
+          <a class="cert-feature-link" href="https://www.credly.com/badges/aa632701-590b-45f2-9c44-02eb4424d89d" target="_blank" rel="noreferrer">View credential ↗</a>
+        </div>
+      </div>
+
+      <div class="moments">
+        <div class="moments-head">
+          <h2 class="rec-title">Code Crafters 3.0</h2>
+          <p class="moments-meta">2nd winner · Team Thunder Tribe · 24-hour hackathon, Saraswati College of Engineering · 28–29 Mar 2026</p>
+        </div>
+        <div class="moments-grid moments-grid--four">
+          <figure>
+            <img src="assets/codecrafters-garden.webp" alt="Aditi Talekar holding the CodeCrafters 3.0 2nd-winner board and her certificate" width="800" height="1066" decoding="async" style="object-position:center 62%">
+            <figcaption>The 2nd-winner board and certificate.</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/codecrafters-scoe.webp" alt="Aditi Talekar with the CodeCrafters 3.0 board outside Saraswati College of Engineering, Kharghar" width="1152" height="1536" decoding="async" style="object-position:center 72%">
+            <figcaption>Saraswati College of Engineering, Kharghar.</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/codecrafters-team.webp" alt="Aditi Talekar and a Team Thunder Tribe teammate holding the CodeCrafters 3.0 2nd-winner cheque and certificates" width="1152" height="1536" decoding="async">
+            <figcaption>Team Thunder Tribe with the cheque and certificates.</figcaption>
+          </figure>
+          <figure>
+            <img class="doc" src="assets/codecrafters-cert.webp" alt="CodeCrafters 3.0 certificate of achievement for Aditi Talekar and Team Thunder Tribe, 2nd rank, 28–29 March 2026" width="1280" height="788" decoding="async">
+            <figcaption>Certificate of achievement — 2nd rank.</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="moments">
+        <div class="moments-head">
+          <h2 class="rec-title">TechVanza Hackathon</h2>
+          <p class="moments-meta">3rd place · RapidReach · SVKM’s Usha Pravin Gandhi College</p>
+        </div>
+        <div class="moments-grid moments-grid--single">
+          <figure>
+            <img src="assets/techvanza-hackathon.webp" alt="The RapidReach team with certificates at the TechVanza Hackathon, SVKM’s Usha Pravin Gandhi College" width="1280" height="960" decoding="async">
+            <figcaption>The RapidReach team at the TechVanza Hackathon.</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="moments">
+        <div class="moments-head">
+          <h2 class="rec-title">Recognition, in pictures</h2>
+          <p class="moments-meta">Electrowiz 2026 · Pravinya 2024 · Internal Hackathon 2022</p>
+        </div>
+        <div class="moments-grid">
+          <figure>
+            <img src="assets/achievements.webp" alt="Aditi Talekar’s awards laid out: the CodeCrafters 3.0 2nd winner board, trophies, medals and certificates" width="1280" height="933" decoding="async">
+            <figcaption>The shelf — CodeCrafters 3.0 2nd winner with Team Thunder Tribe, plus Milestone 2026, HackHive, Electrowiz and TechVanza awards.</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/electrowiz-stage.webp" alt="Aditi Talekar receiving a certificate on stage at DMCE’s Electrowiz 2026" width="716" height="1247" decoding="async">
+            <figcaption>On stage at DMCE Airoli, 1 April 2026.</figcaption>
+          </figure>
+          <figure>
+            <img class="doc" src="assets/electrowiz-cert.webp" alt="Electrowiz 2026 certificate presented to Aditi Talekar for 2nd prize with Deepsky Engineers (Beyond Horizon)" width="1280" height="909" decoding="async">
+            <figcaption>2nd prize at Electrowiz 2026, Deepsky Engineers [Beyond Horizon].</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/electrowiz-team.webp" alt="The Deepsky Engineers team holding their certificates and project poster at Electrowiz 2026" width="1280" height="960" decoding="async">
+            <figcaption>Deepsky Engineers with the project poster.</figcaption>
+          </figure>
+          <figure>
+            <img class="doc" src="assets/pravinya-quiz.webp" alt="Pravinya 2024 state-level technical quiz and technical paper presentation participation certificate for Aditi Talekar, 27 January 2024" width="798" height="617" decoding="async">
+            <figcaption>Pravinya 2024 — state-level technical quiz and paper presentation, participant.</figcaption>
+          </figure>
+          <figure>
+            <img class="doc" src="assets/internal-hackathon-2022.webp" alt="Internal Hackathon 2022 winner certificate for Aditi Talekar of Team Tech Connected, Vidyalankar Polytechnic, Wadala" width="893" height="629" decoding="async">
+            <figcaption>Internal Hackathon 2022 winner, Team Tech Connected — Vidyalankar Polytechnic, Wadala.</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="moments moments--duo">
+        <div class="moments-head">
+          <h2 class="rec-title">Milestone 2026</h2>
+          <p class="moments-meta">1st prize · Tug of War · DMCE Airoli</p>
+        </div>
+        <p class="moments-quote">Not a hackathon, not a tech arena — this one was Tug of War. Grit, endurance and unity carried it.</p>
+        <div class="moments-grid moments-grid--duo">
+          <figure>
+            <img src="assets/tug-of-war-team.webp" style="object-position:center 20%" alt="Aditi Talekar’s Tug of War team holding the trophy and certificates after winning 1st prize at Milestone 2026" width="1152" height="1536" decoding="async">
+            <figcaption>The winning team with the trophy and certificates.</figcaption>
+          </figure>
+          <figure>
+            <img class="doc" src="assets/tug-of-war-cert.webp" alt="Milestone 2026 certificate awarded to Aditi Talekar of TE IT for securing 1st prize in Tug of War" width="843" height="595" decoding="async">
+            <figcaption>Milestone 2026 certificate — 1st prize in Tug of War.</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="moments">
+        <div class="moments-head">
+          <h2 class="rec-title">HackHive 2025</h2>
+          <p class="moments-meta">1st place · 8-hour interdepartmental hackathon · SHAIDS Forum, DMCE Airoli</p>
+        </div>
+        <div class="moments-grid moments-grid--four">
+          <figure>
+            <img class="doc" src="assets/hackhive-cert.webp" alt="HackHive 2025 certificate of achievement for first position, presented to Aditi Talekar of Team Tech Titans" width="1280" height="891" decoding="async">
+            <figcaption>First position certificate — Team Tech Titans.</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/hackhive-portrait.webp" alt="Aditi Talekar holding her HackHive 2025 certificate" width="800" height="1342" decoding="async">
+            <figcaption>With the certificate, after the result.</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/hackhive-prize.webp" alt="Aditi Talekar’s team receiving their prize at the HackHive 2025 prize distribution" width="800" height="1422" decoding="async" style="object-position:center 62%">
+            <figcaption>Prize distribution.</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/hackhive-winners.webp" alt="Winners group photograph at HackHive 2025 in front of the SHAIDS HackHive screen" width="1280" height="960" decoding="async">
+            <figcaption>The winners, all teams together.</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="cert-gallery">
+        <article class="cert-card">
+          <a class="cert-shot" href="assets/capgemini-ai-foundation.webp" target="_blank" rel="noreferrer"><img src="assets/capgemini-ai-foundation.webp" alt="Capgemini University ACTIVATE assessment completion certificate for Aditi Haresh Talekar, dated 24 July 2026" width="1286" height="909" decoding="async"></a>
+          <h3>AI Foundation Badge</h3>
+          <span class="cert-meta">Capgemini · Jul 2026</span>
+        </article>
+
+        <article class="cert-card">
+          <a class="cert-shot" href="assets/aws-cloud-security.webp" target="_blank" rel="noreferrer"><img src="assets/aws-cloud-security.webp" alt="AWS Academy Graduate Cloud Security Foundations training badge certificate for Aditi Talekar, 20 hours, issued 1 May 2026" width="1080" height="834" decoding="async"></a>
+          <h3>AWS Academy Graduate — Cloud Security Foundations</h3>
+          <span class="cert-meta">Amazon Web Services · May 2026 · 20 hours</span>
+        </article>
+
+        <article class="cert-card">
+          <a class="cert-shot" href="assets/edubridge-generative-ai.webp" target="_blank" rel="noreferrer"><img src="assets/edubridge-generative-ai.webp" alt="Certificate of achievement for Aditi Haresh Talekar in Learn Generative AI, an EduBridge vocational course with Capgemini and SAP, 15 September 2025" width="1080" height="764" decoding="async"></a>
+          <h3>Learn Generative AI</h3>
+          <span class="cert-meta">EduBridge · Capgemini &amp; SAP · Sep 2025 · 10 hours</span>
+        </article>
+
+        <article class="cert-card">
+          <a class="cert-shot" href="assets/linkedin-csharp-tdd.webp" target="_blank" rel="noreferrer"><img src="assets/linkedin-csharp-tdd.webp" alt="LinkedIn Learning certificate for C# Test-Driven Development completed by Aditi Talekar, June 2025" width="1080" height="834" decoding="async"></a>
+          <h3>C# Test-Driven Development</h3>
+          <span class="cert-meta">LinkedIn Learning · Jun 2025 · 1h 22m</span>
+        </article>
+
+        <article class="cert-card">
+          <a class="cert-shot" href="assets/linkedin-advanced-python.webp" target="_blank" rel="noreferrer"><img src="assets/linkedin-advanced-python.webp" alt="LinkedIn Learning certificate for Advanced Python Projects: Build AI Applications completed by Aditi Talekar, June 2025" width="1080" height="834" decoding="async"></a>
+          <h3>Advanced Python Projects: Build AI Applications</h3>
+          <span class="cert-meta">LinkedIn Learning · Jun 2025 · 1h 47m</span>
+        </article>
+
+        <article class="cert-card">
+          <a class="cert-shot" href="assets/udemy-python.webp" target="_blank" rel="noreferrer"><img src="assets/udemy-python.webp" alt="Udemy certificate of completion for The Complete Python Developer awarded to Aditi Talekar, 11 March 2025" width="1080" height="803" decoding="async"></a>
+          <h3>The Complete Python Developer</h3>
+          <span class="cert-meta">Udemy · Mar 2025 · 31 hours</span>
+          <a class="cert-link" href="https://ude.my/UC-bbedce94-08af-4376-b9c5-d95afea94120" target="_blank" rel="noreferrer">Verify certificate ↗</a>
+        </article>
+      </div>
+
+      <div class="cert-more">
+        <div class="cert-more-head">
+          <h3>Anthropic Academy</h3>
+          <p>14 course certificates · Issued Jul 2026 · Verify with the credential ID</p>
+        </div>
+        <ul class="cred-list">
+          <li><a href="https://verify.skilljar.com/c/k3m8gy7reeck" target="_blank" rel="noreferrer"><span>Model Context Protocol: Advanced Topics</span><span class="cred-id">k3m8gy7reeck ↗</span></a></li>
+          <li><a href="https://verify.skilljar.com/c/qk8sjnbq8agv" target="_blank" rel="noreferrer"><span>Introduction to Subagents</span><span class="cred-id">qk8sjnbq8agv ↗</span></a></li>
+          <li><a href="https://verify.skilljar.com/c/bq4zeyg9dzxo" target="_blank" rel="noreferrer"><span>Introduction to Model Context Protocol</span><span class="cred-id">bq4zeyg9dzxo ↗</span></a></li>
+          <li><a href="https://verify.skilljar.com/c/a76b9qibfu7y" target="_blank" rel="noreferrer"><span>Introduction to Claude Cowork</span><span class="cred-id">a76b9qibfu7y ↗</span></a></li>
+          <li><a href="https://verify.skilljar.com/c/2h75m4tmhtjv" target="_blank" rel="noreferrer"><span>Introduction to Agent Skills</span><span class="cred-id">2h75m4tmhtjv ↗</span></a></li>
+          <li><a href="https://verify.skilljar.com/c/h8ihd2j6goo5" target="_blank" rel="noreferrer"><span>Claude in Amazon Bedrock</span><span class="cred-id">h8ihd2j6goo5 ↗</span></a></li>
+          <li><a href="https://verify.skilljar.com/c/tdicdiopmt9e" target="_blank" rel="noreferrer"><span>Claude Platform 101</span><span class="cred-id">tdicdiopmt9e ↗</span></a></li>
+          <li><a href="https://verify.skilljar.com/c/wvery357m7bj" target="_blank" rel="noreferrer"><span>Claude on Google Cloud</span><span class="cred-id">wvery357m7bj ↗</span></a></li>
+          <li><a href="https://verify.skilljar.com/c/7gkkx4zp3fj3" target="_blank" rel="noreferrer"><span>Claude Code in Action</span><span class="cred-id">7gkkx4zp3fj3 ↗</span></a></li>
+          <li><a href="https://verify.skilljar.com/c/ugcrph7kqv8a" target="_blank" rel="noreferrer"><span>Claude Code 101</span><span class="cred-id">ugcrph7kqv8a ↗</span></a></li>
+          <li><a href="https://verify.skilljar.com/c/sw7mvtccbh7a" target="_blank" rel="noreferrer"><span>Claude 101</span><span class="cred-id">sw7mvtccbh7a ↗</span></a></li>
+          <li><a href="https://verify.skilljar.com/c/hw4v6cn5mfq2" target="_blank" rel="noreferrer"><span>Building with the Claude API</span><span class="cred-id">hw4v6cn5mfq2 ↗</span></a></li>
+          <li><a href="https://verify.skilljar.com/c/hox49xis9vne" target="_blank" rel="noreferrer"><span>AI Fluency Framework &amp; Foundations</span><span class="cred-id">hox49xis9vne ↗</span></a></li>
+          <li><a href="https://verify.skilljar.com/c/ea6pkrq4cnwa" target="_blank" rel="noreferrer"><span>AI Capabilities and Limitations</span><span class="cred-id">ea6pkrq4cnwa ↗</span></a></li>
+        </ul>
+
+        <div class="cert-extra">
+          <span class="cert-extra-label">Workshop · Jan 2025</span>
+          <p>Basics of Python and Machine Learning — GITS committee, Datta Meghe College of Engineering</p>
         </div>
       </div>
     </div>
@@ -360,7 +770,7 @@
         </div>
         <div class="contact-block">
           <p class="contact-label">Availability</p>
-          <p class="avail">Open to SDE and AI/ML roles,<br>internships and select freelance.<br>Recently at Capgemini, Jul–Sep 2026.</p>
+          <p class="avail">Open to Software Development Engineer (SDE)<br>and AI/ML roles, internships and select freelance.<br>Recently at Capgemini, Jul–Sep 2026.</p>
         </div>
       </div>
     </div>
@@ -375,6 +785,6 @@
   </section>
 </main>
 
-<script src="script.js"></script>
+<script src="script.js?v=6"></script>
 </body>
 </html>
