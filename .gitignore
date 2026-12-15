@@ -3,3 +3,12 @@
 
 # browser screenshots used while building
 shots/
+
+# local only files, not part of the site
+.freebuff/
+.cloud-attachments/
+.rapidreach-site.json
+Red Clean Fashion Designer Portfolio Presentation (1).pdf
+Faceted Portrait in Cobalt Blue.png
+Screenshot 2026-12-04 212651.png
+tools/
